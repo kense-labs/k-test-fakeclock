@@ -1,0 +1,8 @@
+{
+  "scope": "手动单调时钟，最多 64 个一次性定时器，按到期顺序交付，相同时间按登记顺序交付。",
+  "domain": "0 至 15 的步长和待触发时间，重复提取不得再次通知。",
+  "mutant": [
+    "    var id = -1; for i in c.n { if !c.sent[i] && c.at[i] <= c.now && (id < 0 || c.at[i] < c.at[id]) { id = i; } }",
+    "    var id = -1; for i in c.n { if !c.sent[i] && c.at[i] < c.now && (id < 0 || c.at[i] < c.at[id]) { id = i; } }"
+  ]
+}
